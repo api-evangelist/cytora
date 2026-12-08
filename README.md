@@ -107,28 +107,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cytora.com/)
 - [Documentation](https://docs.cytora.com/)
+- [Pricing](https://cytora.com/digital-risk-processing/pricing-integration)
 - [Support](https://cytora.com/about-us/contact-us)
 - [Blog](https://cytora.com/risk-flow-center/blog)
 - [Compliance](https://trust.cytora.com/)
 - [Trust centre](https://trust.cytora.com/)
 - [Privacy policy](https://cytora.com/privacy-policy)
-- [GitHub](https://github.com/cytora)
 - [Status](https://status.cytora.com/)
 
 ## API Evangelist rating
 
-**Kin Score 25.0** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 25.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 32.9 |
+| Access clarity | 40.4 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 23.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,8 +153,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 37.7** — Insurance
+**Regulatory alignment 32.5** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cytora/](https://apis.io/providers/cytora/).
 
